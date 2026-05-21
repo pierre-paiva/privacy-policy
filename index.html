@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Controle de Caixa</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f5f7fa;
+      color: #1a2a3a;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0F4C81, #2E86DE);
+      color: #fff;
+      padding: 48px 24px 36px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.85;
+    }
+
+    .lang-switch {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin: 28px auto 0;
+    }
+
+    .lang-btn {
+      background: rgba(255,255,255,0.2);
+      border: 2px solid rgba(255,255,255,0.6);
+      color: #fff;
+      padding: 8px 22px;
+      border-radius: 24px;
+      cursor: pointer;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+
+    .lang-btn.active,
+    .lang-btn:hover {
+      background: rgba(255,255,255,0.35);
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+    }
+
+    .section {
+      background: #fff;
+      border-radius: 16px;
+      padding: 32px 36px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+
+    .section h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #0F4C81;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #e8f0fb;
+    }
+
+    .section p {
+      font-size: 0.97rem;
+      color: #3a4a5a;
+      margin-bottom: 10px;
+    }
+
+    .section ul {
+      padding-left: 20px;
+      margin-bottom: 10px;
+    }
+
+    .section ul li {
+      font-size: 0.97rem;
+      color: #3a4a5a;
+      margin-bottom: 6px;
+    }
+
+    .highlight-box {
+      background: #eaf4ff;
+      border-left: 4px solid #2E86DE;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      font-size: 0.95rem;
+      color: #1a3a5a;
+    }
+
+    .contact-box {
+      background: #f0f7ff;
+      border-radius: 12px;
+      padding: 20px 24px;
+      text-align: center;
+    }
+
+    .contact-box a {
+      color: #2E86DE;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 0.85rem;
+      color: #8a9aaa;
+    }
+
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🔒 Política de Privacidade</h1>
+  <p>Controle de Caixa — Pierre de Oliveira Paiva</p>
+  <div class="lang-switch">
+    <button class="lang-btn active" onclick="setLang('pt')">🇧🇷 Português</button>
+    <button class="lang-btn" onclick="setLang('en')">🇺🇸 English</button>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- ───────────── PORTUGUÊS ───────────── -->
+  <div data-lang="pt" class="active">
+
+    <div class="section">
+      <h2>1. Introdução</h2>
+      <p>Esta Política de Privacidade descreve como o aplicativo <strong>Controle de Caixa</strong>, desenvolvido por <strong>Pierre de Oliveira Paiva</strong>, coleta, usa e protege as informações dos usuários.</p>
+      <p>Ao utilizar o aplicativo, você concorda com os termos desta política.</p>
+      <p><strong>Última atualização:</strong> 21 de maio de 2026</p>
+    </div>
+
+    <div class="section">
+      <h2>2. Coleta de Dados</h2>
+      <div class="highlight-box">
+        ✅ <strong>O Controle de Caixa NÃO coleta, transmite nem armazena nenhum dado pessoal em servidores externos.</strong>
+      </div>
+      <p>Todos os dados inseridos no aplicativo (lançamentos de exames, valores, locais de trabalho e observações) são armazenados <strong>exclusivamente no dispositivo do usuário</strong>, utilizando o armazenamento local do sistema operacional.</p>
+      <p>O aplicativo <strong>não requer criação de conta</strong>, login ou qualquer tipo de identificação pessoal.</p>
+    </div>
+
+    <div class="section">
+      <h2>3. Uso das Informações</h2>
+      <p>As informações inseridas pelo usuário são utilizadas exclusivamente para:</p>
+      <ul>
+        <li>Exibir o calendário de lançamentos de exames</li>
+        <li>Gerar o resumo mensal com gráficos e totais</li>
+        <li>Criar relatórios em PDF para exportação</li>
+      </ul>
+      <p>Nenhuma informação é compartilhada com terceiros, anunciantes ou qualquer serviço externo.</p>
+    </div>
+
+    <div class="section">
+      <h2>4. Armazenamento Local</h2>
+      <p>Os dados são salvos localmente no dispositivo usando o <strong>AsyncStorage</strong> do sistema operacional. Esses dados:</p>
+      <ul>
+        <li>Permanecem no dispositivo mesmo após fechar o aplicativo</li>
+        <li>São removidos ao desinstalar o aplicativo</li>
+        <li>Não são sincronizados com nenhum servidor ou nuvem</li>
+        <li>Não são acessíveis por outros aplicativos</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>5. Exportação de PDF</h2>
+      <p>A funcionalidade de exportação de PDF gera um arquivo localmente no dispositivo. O compartilhamento desse arquivo é feito exclusivamente pelo usuário, através dos aplicativos de sua escolha (WhatsApp, e-mail, etc.). O desenvolvedor não tem acesso ao conteúdo exportado.</p>
+    </div>
+
+    <div class="section">
+      <h2>6. Permissões do Aplicativo</h2>
+      <p>O Controle de Caixa <strong>não solicita</strong> permissões de acesso a câmera, microfone, localização, contatos, galeria de fotos ou qualquer outro recurso sensível do dispositivo.</p>
+    </div>
+
+    <div class="section">
+      <h2>7. Crianças</h2>
+      <p>Este aplicativo é destinado a profissionais de saúde adultos. Não coletamos intencionalmente informações de crianças menores de 13 anos.</p>
+    </div>
+
+    <div class="section">
+      <h2>8. Alterações nesta Política</h2>
+      <p>Esta política pode ser atualizada periodicamente. Notificaremos os usuários sobre alterações significativas por meio de uma atualização do aplicativo. O uso continuado do aplicativo após as alterações constitui aceitação da nova política.</p>
+    </div>
+
+    <div class="section">
+      <h2>9. Contato</h2>
+      <div class="contact-box">
+        <p>Em caso de dúvidas sobre esta política de privacidade, entre em contato:</p>
+        <br>
+        <p><strong>Pierre de Oliveira Paiva</strong></p>
+        <p><a href="mailto:pierrepaiva@hotmail.com">pierrepaiva@hotmail.com</a></p>
+      </div>
+    </div>
+
+  </div><!-- /pt -->
+
+  <!-- ───────────── ENGLISH ───────────── -->
+  <div data-lang="en">
+
+    <div class="section">
+      <h2>1. Introduction</h2>
+      <p>This Privacy Policy describes how the <strong>Cash Control</strong> app, developed by <strong>Pierre de Oliveira Paiva</strong>, collects, uses, and protects user information.</p>
+      <p>By using the app, you agree to the terms of this policy.</p>
+      <p><strong>Last updated:</strong> May 21, 2026</p>
+    </div>
+
+    <div class="section">
+      <h2>2. Data Collection</h2>
+      <div class="highlight-box">
+        ✅ <strong>Cash Control does NOT collect, transmit, or store any personal data on external servers.</strong>
+      </div>
+      <p>All data entered in the app (exam entries, values, work locations, and notes) is stored <strong>exclusively on the user's device</strong>, using the operating system's local storage.</p>
+      <p>The app <strong>does not require account creation</strong>, login, or any form of personal identification.</p>
+    </div>
+
+    <div class="section">
+      <h2>3. Use of Information</h2>
+      <p>Information entered by the user is used solely to:</p>
+      <ul>
+        <li>Display the exam entry calendar</li>
+        <li>Generate monthly summaries with charts and totals</li>
+        <li>Create PDF reports for export</li>
+      </ul>
+      <p>No information is shared with third parties, advertisers, or any external service.</p>
+    </div>
+
+    <div class="section">
+      <h2>4. Local Storage</h2>
+      <p>Data is saved locally on the device using the operating system's <strong>AsyncStorage</strong>. This data:</p>
+      <ul>
+        <li>Remains on the device even after closing the app</li>
+        <li>Is removed when the app is uninstalled</li>
+        <li>Is not synced with any server or cloud service</li>
+        <li>Is not accessible by other apps</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>5. PDF Export</h2>
+      <p>The PDF export feature generates a file locally on the device. Sharing that file is done exclusively by the user through apps of their choice (WhatsApp, email, etc.). The developer has no access to the exported content.</p>
+    </div>
+
+    <div class="section">
+      <h2>6. App Permissions</h2>
+      <p>Cash Control does <strong>not request</strong> access to the camera, microphone, location, contacts, photo library, or any other sensitive device resource.</p>
+    </div>
+
+    <div class="section">
+      <h2>7. Children</h2>
+      <p>This app is intended for adult healthcare professionals. We do not knowingly collect information from children under the age of 13.</p>
+    </div>
+
+    <div class="section">
+      <h2>8. Changes to This Policy</h2>
+      <p>This policy may be updated periodically. We will notify users of significant changes through an app update. Continued use of the app after changes constitutes acceptance of the new policy.</p>
+    </div>
+
+    <div class="section">
+      <h2>9. Contact</h2>
+      <div class="contact-box">
+        <p>If you have any questions about this privacy policy, please contact:</p>
+        <br>
+        <p><strong>Pierre de Oliveira Paiva</strong></p>
+        <p><a href="mailto:pierrepaiva@hotmail.com">pierrepaiva@hotmail.com</a></p>
+      </div>
+    </div>
+
+  </div><!-- /en -->
+
+</div><!-- /container -->
+
+<footer>
+  &copy; 2026 Pierre de Oliveira Paiva · Controle de Caixa
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('[data-lang]').forEach(el => {
+      el.classList.toggle('active', el.dataset.lang === lang);
+    });
+    document.querySelectorAll('.lang-btn').forEach((btn, i) => {
+      btn.classList.toggle('active', (i === 0 && lang === 'pt') || (i === 1 && lang === 'en'));
+    });
+  }
+</script>
+
+</body>
+</html>
